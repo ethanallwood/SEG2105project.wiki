@@ -9,7 +9,7 @@ Ethan Allwood
 Nic Vittorini    
   
 **Current Work:**
-Firebase integration - Henry
-Administration Page - Nic
-...
+Firebase integration - Henry  
+Administration Page - Nic  
+...  
 Please add your current job!
