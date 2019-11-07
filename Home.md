@@ -6,8 +6,8 @@ Justin Power
 Eric Assadi  
 Henry Chen  
 Ethan Allwood  
-Nic Vittorini  
-
+Nic Vittorini    
+  
 **Current Work:**
 Firebase integration - Henry
 Administration Page - Nic
