@@ -8,7 +8,7 @@ Henry Chen
 Ethan Allwood  
 Nic Vittorini    
   
-**Current Work:**
+**Current Work:**  
 Firebase integration - Henry  
 Administration Page - Nic  
 ...  
